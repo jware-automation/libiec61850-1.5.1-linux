@@ -1,4 +1,6 @@
 #!/usr/bin/python
+import utils.transport
+import utils.session
 import os,sys
 import iec61850
 if __name__=="__main__":
